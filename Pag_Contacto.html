@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <Title> Pagina de contacto</Title>
+        <style>
+         body {
+                font-family: 'Monserrat', sans-serif;
+                background-color: #bfccf8;
+                margin: 0;
+                padding: 100px;
+              }
+         table {
+                 /* O porcentajes como 50%, o píxeles como 800px */
+                background-color: #88c7fa;
+                border-spacing: 20px;
+               }
+   
+            h4{
+                font-family: 'Montserrat', serif;
+                font-size: 70px;
+                color: #1991c9;
+                -webkit-text-stroke: 3px #1c6da7;
+                font-weight: bold;
+            }
+            .boton-pulso { 
+                    padding: 10px 30px;      /* más espacio alrededor del texto */
+                    font-size: 20px;  
+                    background-color: rgb(6, 218, 17); 
+                    color: white;
+                    border: none;
+                    border-radius: 5px;
+                    animation: pulso 1s infinite;
+                    cursor: pointer;
+                     }
+
+                     @keyframes pulso {
+                     0% { transform: scale(1); }
+                    50% { transform: scale(1.1); }
+                    100% { transform: scale(1); }
+                    }
+        </style>   
+    </head>
+    <body>
+        <center>
+        <Table>
+        <tr>
+        <td><h3><br> 
+            <div class="centro">
+            <center><button class="boton-pulso" onclick="mostrarAlerta()">Autora</button></center></div>
+        <script>
+        function mostrarAlerta() {
+            alert("Hola mi nombre es Magdalena López  Reyes, soy estudiante del Colegio de Estudios Cietíficos y Tecnológicos del Estado de Hidalgo y estoy cursando el 5° Semestre de la carrera de programación.");
+        }
+       </script>
+
+
+
+
+        <br><br><center><a href="mailto:magdalopez220708@gmail.com"><img src="Imágenes/gmail.png" width="100px" height="100px"></a> &nbsp; &nbsp; <a href="https://wa.link/gj10tk"><img src="Imágenes/WhatsApp.png" width="100px" height="100px"></a> &nbsp; &nbsp;
+        <a href="https://www.facebook.com/profile.php?id=100090829511941&mibextid=ZbWKwL"> <img src="Imágenes/Facebbok-removebg-preview.png" width="100px" height="100px"></a>&nbsp; &nbsp; <a href="https://maps.app.goo.gl/kWbLma53GjunHJir6"><img src="Imágenes/ubicacion-removebg-preview - copia.png" width="100px" height="100px"></a> &nbsp; &nbsp;&nbsp; &nbsp;<h3 style="text-align: center;">Estudiante del Cecyteh Plantel Calnali.</h3>
+        </center></td>
+
+        </td>
+        </tr>
+        </Table></center>
+    </body>    
+
+</html>
+

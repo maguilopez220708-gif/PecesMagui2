@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cátalogo de animales en venta</title>
+  <style>
+         
+     h1{
+       font-family: 'Raleway', serif;
+       font-size: 70px;
+       color:  #48b851;
+       -webkit-text-stroke: 2px #0f6b1e ;
+       font-weight: bold;
+     }
+    body {
+      font-family: 'Monserrat', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #D1FEB8;
+    }
+    /* Centrado horizontal de la tabla */
+    .table-container {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    table {
+      border-collapse: collapse;
+      width: 80%;
+      margin: auto; /* respaldo adicional para centrar */
+      background-color: 	#8bfc4e;
+    }
+    td {
+      padding: 20px;
+      text-align: center;
+    }
+    /* Estilos del catálogo de tarjetas */
+    .catalog {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      box-sizing: border-box;
+      width: calc(50% - 10px);
+      border: 6px solid #177235;
+      border-radius: 10px;
+      background-color: #50e05c;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px;
+    }
+    .card img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .card-details {
+      margin-top: 12px;
+      text-align: left;
+      width: 100%;
+    }
+    .card-details p {
+      font-family: 'Roboto', sans-serif;
+      margin: 4px 0;
+      font-size: 20px;
+    }
+    @media (max-width: 600px) {
+      .card {
+        width: 100%;
+      }
+    }
+
+
+
+  </style>
+</head>
+<body>
+
+<div class="table-container">
+  <table>
+    <tr>
+      <td>
+      <h1>“El Mundo Animal de Ixcatepec”</h1>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <div class="catalog">
+          <div class="card">
+            <img src="Imágenes/45.jpg" width="400" height="300" alt="carpa espejo">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Carpa espejo</p>
+              <p><strong>Edad:</strong> 1año</p>
+              <p><strong>Peso aprox:</strong> 1 kg</p>
+              <p><strong>Precio:</strong> $160 el kilo ya limpia</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="Imágenes/9.jpeg" width="400" height="300" alt="Pez Grande">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Tilapia</p>
+              <p><strong>Edad:</strong> 1 año</p>
+              <p><strong>Peso aprox:</strong> 1 kg</p>
+              <p><strong>Precio:</strong> $160 el kilo ya limpia</p>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+
+
+    <tr>
+      <td>
+        <div class="catalog">
+          <div class="card">
+            <img src="Imágenes/38.jpeg" width="400" height="300" alt="Pollo">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Pollo</p>
+              <p><strong>Edad:</strong> 5 meses</p>
+              <p><strong>Peso aprox:</strong> 3 kg</p>
+              <p><strong>Precio:</strong> $350</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="Imágenes/30.jpeg" width="400" height="300" alt="Borregos">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Borregos</p>
+              <p><strong>Edad:</strong> 1 año</p>
+              <p><strong>Peso aprox:</strong> Entre 30 y 40 kg</p>
+              <p><strong>Precio:</strong> $110 pesos el kilo(se pesa vivo)</p>
+              <p><strong>*</strong>No está en existencia</p>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <div class="catalog">
+          
+          <div class="card">
+            <img src="Imágenes/43.jpeg" width="400" height="300" alt="Puerco rojo">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Lechona</p>
+              <p><strong>Edad:</strong> 2 meses</p>
+              <p><strong>Peso aprox:</strong> 15 kg</p>
+              <p><strong>Precio:</strong> $1500</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="Imágenes/46.jpeg" width="400" height="300" alt="Puercos gordos">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Puercos gordos</p>
+              <p><strong>Edad:</strong> 8 meses</p>
+              <p><strong>Peso aprox:</strong> 120 kg</p>
+              <p><strong>Precio:</strong> $55 pesos el kilo(se pesa vivo)</p>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        <div class="catalog">
+          
+          <div class="card">
+            <img src="Imágenes/47.jpeg" width="400" height="300" alt="Puerca gorda">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Puerca gorda tierna</p>
+              <p><strong>Edad:</strong> 7 meses</p>
+              <p><strong>Peso aprox:</strong> 110 kg</p>
+              <p><strong>Precio:</strong> $55 pesos el kilo(se pesa vivo)</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="Imágenes/48.jpeg" width="400" height="300"  alt="Borregos gordos">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Borregos gordos</p>
+              <p><strong>Edad:</strong> 11 meses</p>
+              <p><strong>Peso aprox:</strong> 30 kg</p>
+              <p><strong>Precio:</strong> $110 pesos el kilo(se pesa vivo)</p>
+              <p><strong>*</strong>No está en existencia</p>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+    
+    <tr>
+      <td>
+        <div class="catalog">
+          
+          <div class="card">
+            <img src="Imágenes/49.jpeg"  width="400" height="300" alt="Perro fino">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Perro fino</p>
+              <p><strong>Edad:</strong> 2 meses</p>
+              <p><strong>Peso aprox:</strong> 2.5 kg</p>
+              <p><strong>Precio:</strong> $1300 pesos</p>
+              <p><strong>*</strong>No está en existencia</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="Imágenes/51.jpeg"  width="400" height="300" alt="Lechones">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Lechones</p>
+              <p><strong>Edad:</strong> 2 meses</p>
+              <p><strong>Peso aprox:</strong> 15 kg</p>
+              <p><strong>Precio:</strong> $1500 c/u</p>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+
+    
+    <tr>
+      <td>
+        <div class="catalog">
+          
+          <div class="card">
+            <img src="Imágenes/52.jpeg"  width="400" height="300" alt="Vaca">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Vaca</p>
+              <p><strong>Edad:</strong> 3 años</p>
+              <p><strong>Peso aprox:</strong> 600 kg</p>
+              <p><strong>Precio:</strong> $40,000 pesos</p>
+              <p><strong>*</strong>No está en existencia</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="Imágenes/53.jpeg"  width="400" height="300" alt="Vecerra">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> vecerra</p>
+              <p><strong>Edad:</strong> 1.5 años</p>
+              <p><strong>Peso aprox:</strong> 250 kg</p>
+              <p><strong>Precio:</strong> $20,000 pesos</p>
+              <p><strong>*</strong>No está en existencia</p>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+
+    
+    <tr>
+      <td>
+        <div class="catalog">
+          
+          <div class="card">
+            <img src="Imágenes/54.jpeg" width="400" height="300" alt="Gata">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Gatas </p>
+              <p><strong>Edad:</strong> 6 meses</p>
+              <p><strong>Peso aprox:</strong> 1.5 kg</p>
+              <p><strong>Precio:</strong> $50 pesos</p>
+              <p><strong>*</strong>No está en existencia</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="Imágenes/55.jpeg" width="400" height="300" alt="Lechones">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Lechones</p>
+              <p><strong>Edad:</strong> 2 meses</p>
+              <p><strong>Peso aprox:</strong> 15 kg</p>
+              <p><strong>Precio:</strong> $1500 pesos c/u</p>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+        
+    <tr>
+      <td>
+        <div class="catalog">
+          
+          <div class="card">
+            <img src="Imágenes/56.jpeg" width="400" height="300" alt="Vecerra">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Vecerra </p>
+              <p><strong>Edad:</strong> 9 meses</p>
+              <p><strong>Peso aprox:</strong> 250 kg</p>
+              <p><strong>Precio:</strong> $20,000 pesos</p>
+              <p><strong>*</strong>No está en existencia</p>
+            </div>
+          </div>
+          
+          <div class="card">
+            <img src="Imágenes/57.jpeg" width="400" height="300" alt="Puerca gorda">
+            <div class="card-details">
+              <p><strong>Nombre:</strong> Puerca Gorda</p>
+              <p><strong>Edad:</strong> 8 meses</p>
+              <p><strong>Peso aprox:</strong> 125 kg</p>
+              <p><strong>Precio:</strong> $55 pesos el kilo(se pesa vivo)</p>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+    
+  </table>
+</div>
+
+</body>
+</html>

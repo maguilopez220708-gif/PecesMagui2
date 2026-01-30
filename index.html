@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+  <title>Granja Peces Ixcatepec</title>
+  <style>
+    body {
+      font-family: 'Roboto',serif;
+      margin: 0;
+      padding: 0;
+    }
+    
+    h2 {
+      font-weight: bold;      /* letra más gruesa (equivale a 700) */
+    }
+    
+    h6{
+       font-family: 'Roboto', serif;
+       font-size: 35px;
+       color: #4a848d;
+       -webkit-text-stroke: 1px  #1c6da7;
+       font-weight: bold;
+     }
+
+    h4{
+            font-family: 'Montserrat', serif;
+            font-size: 90px;
+            color: #51b7e6;
+            -webkit-text-stroke: 3px #1c6da7;
+            font-weight: bold;
+     }
+     
+     h1{
+       font-family: 'Raleway', serif;
+       font-size: 70px;
+       color:  #51b7e6;
+       -webkit-text-stroke: 2px #1c6da7 ;
+       font-weight: bold;
+     }
+ 
+   
+    table {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      background-color: 	#e0f7fa	;
+      border-spacing: 0;
+      margin-top: 0;
+      margin-bottom: 0;
+      padding-right: 50px;
+    }
+    
+    td > div,
+    td > p {
+      width: 90%;              /* opcional: limita ancho para estética */
+      margin: 0 auto;          /* centra el bloque dentro de la celda */
+      text-align: justify;     /* o center, según estilo deseado */
+    }
+ 
+    .wrapper-titulo {
+     width: 80%;
+     margin: 50px auto; /* separa del contenido exterior */
+     background-color: 	#bfe4e4; /* color del "margen visible" */
+     border-radius: 50%;
+     padding: 50px; /* espacio entre borde y contenedor interno */
+     box-sizing: border-box;
+    }
+
+    .imagen-titulo {
+     width: 100%;
+     height: 500px;
+     border-radius: 50%;
+     background-image: url('Imágenes/IMG-P01.jpeg');
+     background-size: cover;
+     background-position: center;
+     animation: zoom 2s ease-in-out infinite;
+    }
+    
+    @keyframes zoom {
+    0%, 100% {
+    transform: scale(1);
+    }
+    50% {
+    transform: scale(1.2);
+    }
+    }
+  
+    .texto-superpuesto {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: 			#4f7e85 ;
+      -webkit-text-stroke: 1px 	 #142e41;
+      padding: 20px;
+      font-size: 50px;
+      font-weight: bold;
+      text-align: center;
+      width: 80%;
+      border-radius: 10px;
+    }
+
+    .flex-buttons {
+     display: flex;
+     justify-content: center;
+     gap: 15px;
+    }
+    .flex-buttons .btn {
+     flex: 1;
+    }
+
+    a.btn,
+    a.btn:link,
+    a.btn:visited {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     padding: 5px ;
+     background-color: 			#9adde6;
+     font-family: 'Pacifico', serif;
+     -webkit-text-stroke: 1px #227883;
+     color: #44a6b3;
+     font-size: 2rem;
+     font-weight: 700;
+     text-decoration: none;
+     border-radius: 30px;
+     position: relative;
+     cursor: pointer;
+     display: inline-flex;
+     width: fit-content;
+     text-align:center;
+    }
+
+    a.btn::before {
+     content: '';
+     position: absolute;
+     inset: 0;
+     border: 5px solid  #050c66;
+     border-radius: 20px;
+     transition: transform 0.3s ease;
+     overflow: hidden;
+     border: none;
+    }
+
+
+    a.btn:hover,
+    a.btn:hover:link,
+    a.btn:hover:visited {
+     background-color: #36e0f7;
+     transform: translateY(-3px);
+     border-radius: 20px;
+     position: relative;
+     cursor: pointer;
+    }
+
+    a.btn:hover::before {
+     transform: scale(1.05);
+    }
+    @keyframes pulse-hover {
+     25% { transform: scale(1.1); }
+     75% { transform: scale(0.95); }
+    }
+
+    a.btn:hover {
+     animation: pulse-hover 0.8s ease-in-out infinite;
+    }
+  
+    .contenido {
+     padding: 20px;
+    }
+
+    .carrusel-container {
+     background-color: #e0f7fa; /* Cambia este color según tu preferencia */
+     padding: 40px 0;           /* Espacio arriba y abajo del carrusel */
+    }
+
+    .carrusel {
+      width: 80%;
+      max-width: 700px;
+      height: 400px;
+      margin: 50px auto;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      position: relative;
+    }
+
+
+    .imagenes {
+      display: flex;
+      width: 400%;
+      height: 100%;
+      animation: deslizamiento 40s infinite;
+    }
+
+    .imagenes img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @keyframes deslizamiento {
+      0%   { transform: translateX(0%); }
+      25%  { transform: translateX(-100%); }
+      50%  { transform: translateX(-200%); }
+      75%  { transform: translateX(-300%); }
+      100% { transform: translateX(0%); }
+    }
+    .mi-recuadro {
+     display: inline-flex;               /* centra su contenido fácilmente */
+     justify-content: center;
+     align-items: center;
+  
+     width: auto;                        /* se ajusta al texto */
+     max-width: 90%;                     /* evita estirarse demasiado en móvil */
+     padding: 1rem 1.6rem;               /* espacio dentro del recuadro */
+
+     box-shadow: 0 20px 20px rgba(0, 0, 0, 0.15);
+     border: 5px solid #51b7e6;          /* borde principal con color azuloso */
+     background-color: rgba(255, 255, 255, 0.85); /* blanco semitransparente */
+     border-radius: 50px;                 /* esquinas redondeadas */
+  
+     font-size: 2rem;
+     font-weight: 600;
+     color: #12353b;
+  
+     margin: 1.5rem auto;                /* centrado lateral y separación de otros bloques */
+     text-align: center;
+  
+     box-sizing: border-box;             /* respeta padding y border en el ancho definido */
+    }
+
+  
+  
+  </style>
+</head>
+<body>
+
+  <!-- Tabla con imagen de fondo y texto centrado -->
+   <center>
+  <table>
+    <tr>
+      <td>
+        <div class="wrapper-titulo">
+          <div class="imagen-titulo">
+            <div class="imagen-titulo">
+              <div class="texto-superpuesto">
+              Bienvenido a la Granja Peces Ixcatepec
+            </div>
+          </div>
+        </div>
+      </div>
+    </td>
+  </tr>
+</table>
+<table>
+  <!-- Secciones de bontones-->
+  <td coslpan="50"></td>
+    <div class="contenido"></div>
+    <td colspan="50">
+    <center><h4>¿Qué ofrecemos?</h4></center></td>
+    <table class="botonera2">
+    <tr>
+      <td colspan="50">
+       <div class="flex-buttons">
+        <a href="Catálogo.html" class="btn">Cátalogo de animales en venta</a>
+        <a href="Beneficios de cada uno de nuestros productos.html" class="btn">Beneficios de cada uno de nuestros productos</a>
+        <a href="Pag_Contacto.html" class="btn">Contáctame</a>
+        </div>
+     
+      </td>
+    </tr>
+
+    <td colspan="50"><div align="justify"><p><h6>«En esta granja no solo tienes peces frescos, sino también una increíble variedad de animales criados por el cuidado de nosotros, los propios productores de la unidad. Aquí no solo vendemos productos, compartimos historias: desde cómo nace cada pez hasta como llega a tu plato.»</h6></p>
+    <p><h6>“Somos una unidad dedicada al engorde de peces: adquirimos alevines de calidad, los alimentamos y cuidamos hasta que alcanzan su tamaño ideal para venta.”</h6></p>
+    <center><div class="mi-recuadro">
+    <p><h1>¿Te animas a conocer la magia de la vida rural en primera persona?</h1></p></div></center>
+    <p> </p>
+    </div></td>
+
+    <div class="carrusel-container">
+    <div class="carrusel">
+    <div class="imagenes">
+      <img src="Imágenes/1.jpeg" alt="Bonita el agua">
+      <img src="Imágenes/1.jpeg" alt="Selección de pez">
+      <img src="Imágenes/2.jpeg" alt="Estanques">
+      <img src="Imágenes/3.jpeg" alt="El productor hechando la atarraya">
+      <img src="Imágenes/5.jpeg" alt="Oxgenación">
+      <img src="Imágenes/8.jpeg" alt="Oxigenación a los peces">
+      <img src="Imágenes/10.jpeg" alt="Desdoble de pez">
+      <img src="Imágenes/11.jpeg" alt="Resultado de la producción">
+      <img src="Imágenes/12.jpeg" alt="Una delicia">
+      <img src="Imágenes/15.jpeg" alt="Limpiando el pescado">
+      <img src="Imágenes/18.jpeg" alt="Demostración de estanques">
+      <img src="Imágenes/20.jpeg" alt="Qué maravilla">
+      <img src="Imágenes/25.jpeg" alt="Bonita el agua">
+      <img src="Imágenes/26.jpeg" alt="Que hermosura de estanques">
+      <img src="Imágenes/32.jpeg" alt="Engorda de pez">
+      <img src="Imágenes/42.jpeg" alt="Qué maravilla">
+      <img src="Imágenes/29.jpeg" alt="Bonita el agua">
+      <img src="Imágenes/28.jpeg" alt="Bonita el agua">
+      <img src="Imágenes/31.jpeg" alt="Bonita el agua">
+      <img src="Imágenes/34.jpeg" alt="Bonita el agua">
+      <img src="Imágenes/37.jpeg" alt="Bonita el agua">
+    </div>
+  </div>
+  </div>
+
+
+</table>
+</body>
+</table>
+<center>
+</html>
